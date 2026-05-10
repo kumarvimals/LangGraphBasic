@@ -1,0 +1,18 @@
+[project]
+name = "langgraph_basic"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.8",
+    "git-filter-repo>=2.47.0",
+    "ipython>=9.13.0",
+    "jupyterlab>=4.5.7",
+    "langchain>=0.3.28",
+    "langchain-chroma>=0.2.6",
+    "langchain-community>=0.3.31",
+    "langchain-openai>=0.3.35",
+    "langgraph>=1.0.1",
+    "pypdf>=6.11.0",
+]
